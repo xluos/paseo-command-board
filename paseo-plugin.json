@@ -1,0 +1,9 @@
+{
+  "id": "command-board",
+  "name": "工作台看板",
+  "description": "零侵入跨项目、跨工作区、跨 Tab 多列卡片看板，聚合 Agent 待办、飞书待确认与飞书已自动回复记录，支持原地回复与一键定位 Tab。",
+  "requirements": {
+    "paseo": ">=0.18.0",
+    "app": ">=0.18.0"
+  }
+}
